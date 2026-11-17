@@ -32,49 +32,49 @@ export default function Home() {
   const weekDays = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const timeSlots = ['10:30 AM', '12:00 PM', '02:30 PM', '04:30 PM', '06:30 PM'];
 
-  // 6 Iconic Services matching reference grid
+  // 6 Iconic Services matching client's official ladies rate card
   const editorialServices = [
     {
-      id: 'couture-haircut',
-      title: 'Couture Haircut',
-      subtitle: 'Precision architectural face-framing & bespoke blowout',
+      id: 'gaurav-haircut',
+      title: "Gaurav's Haircut",
+      subtitle: 'Architectural face-framing cut, wash & signature blow dry finish',
       icon: Scissors,
-      price: 'From ₹1,499'
+      price: '₹600'
     },
     {
-      id: 'balayage-color',
-      title: 'Balayage & Color',
-      subtitle: 'Freehand seamless sun-kissed blending & gloss infusion',
+      id: 'highlights-full-global',
+      title: 'Highlights (Full Global)',
+      subtitle: 'Full-head dimensional foil highlights, root melt & gloss toner',
       icon: Sparkles,
-      price: 'From ₹5,999'
+      price: 'From ₹5,500'
     },
     {
-      id: 'hydra-spa-ritual',
-      title: 'Hydra Spa Ritual',
-      subtitle: 'Deep scalp diagnostic, micro-mist therapy & Olaplex restore',
-      icon: Droplet,
-      price: 'From ₹2,999'
-    },
-    {
-      id: 'mens-grooming',
-      title: 'Men’s Grooming',
-      subtitle: 'Executive scissor cut, hot towel shave & beard contouring',
-      icon: Wind,
-      price: 'From ₹1,199'
-    },
-    {
-      id: 'keratin-botox',
-      title: 'Keratin & Botox',
-      subtitle: 'Advanced amino-acid smoothing for 5-month mirror shine',
+      id: 'nanoplastia-treatment',
+      title: 'Nanoplastia & Botox',
+      subtitle: 'Organic amino-acid deep fiber restructuring & mirror gloss',
       icon: ShieldCheck,
-      price: 'From ₹4,999'
+      price: 'From ₹5,500'
     },
     {
-      id: 'skin-aesthetics',
-      title: 'Skin Aesthetics',
-      subtitle: 'Medical-grade hydrafacials, brightening peels & LED therapy',
+      id: 'hydra-facial',
+      title: 'Hydra Facial',
+      subtitle: 'Medical-grade vortex extraction, antioxidant infusion & LED therapy',
       icon: Hand,
-      price: 'From ₹3,499'
+      price: '₹4,000'
+    },
+    {
+      id: 'bombini-ice-cream',
+      title: 'Ice Cream Mani & Pedi',
+      subtitle: 'Bombini aroma fizz bath, whipped berry scrub & soothing reflexology',
+      icon: Droplet,
+      price: '₹1,500'
+    },
+    {
+      id: 'rica-waxing',
+      title: 'Rica Italian Waxing',
+      subtitle: 'Colophony-free liposoluble painless waxing & soothing aftercare',
+      icon: Wind,
+      price: 'From ₹550'
     }
   ];
 

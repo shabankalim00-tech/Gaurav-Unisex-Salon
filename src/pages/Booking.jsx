@@ -11,7 +11,7 @@ import {
   ShieldCheck, 
   Coffee 
 } from 'lucide-react';
-import { SALON_INFO, SERVICES, STYLISTS } from '../data/salonData';
+import { SALON_INFO, SERVICES } from '../data/salonData';
 
 export default function Booking() {
   const [formData, setFormData] = useState({
