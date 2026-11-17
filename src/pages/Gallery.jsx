@@ -27,7 +27,7 @@ export default function Gallery() {
   const [playingReelId, setPlayingReelId] = useState(null);
   const [isMuted, setIsMuted] = useState(true);
 
-  const reelCategories = ['all', 'Styling & Haircut', 'Hair Color', 'Consultation & Cut', 'Styling & Blow Dry'];
+  const reelCategories = ['all', 'Hair Color', 'Styling & Haircut', 'Hair Treatment', 'Consultation & Cut', 'Styling & Blow Dry'];
 
   const filteredReels = reelFilter === 'all'
     ? SALON_REELS

@@ -770,6 +770,136 @@ export const SALON_REELS = [
     posterUrl: "/reels/reel-7-thumb.jpg",
     description: "Cheerful salon experience, precision haircut, and master styling with founder Gaurav.",
     instagramUrl: "https://www.instagram.com/reel/DZ4eptEpkJA/"
+  },
+  {
+    id: "reel-8",
+    title: "Trendsetting Curtain Fringe & Layered Blowout",
+    category: "Styling & Haircut",
+    duration: "0:10",
+    videoUrl: "/reels/reel-8.mp4",
+    posterUrl: "/reels/reel-8-thumb.jpg",
+    description: "Going with the trend! Effortless face-framing layers and bouncy silk blow dry finish.",
+    instagramUrl: "https://www.instagram.com/reel/DXOyYs_iW0j/"
+  },
+  {
+    id: "reel-9",
+    title: "Pink Punch Dimensional Pastel Balayage",
+    category: "Hair Color",
+    duration: "0:21",
+    videoUrl: "/reels/reel-9.mp4",
+    posterUrl: "/reels/reel-9-thumb.jpg",
+    description: "Tastes like punch, looks like art! Bespoke pastel pink gloss ribbons crafted at Dwarka Sector-6.",
+    instagramUrl: "https://www.instagram.com/reel/DbqJf0vp5oN/"
+  },
+  {
+    id: "reel-10",
+    title: "Silk Protein Infusion & Anti-Frizz Glass Therapy",
+    category: "Hair Treatment",
+    duration: "0:13",
+    videoUrl: "/reels/reel-10.mp4",
+    posterUrl: "/reels/reel-10-thumb.jpg",
+    description: "Frizz out, shine in! Experience the silk protein magic with complete cuticle alignment and liquid glass luster.",
+    instagramUrl: "https://www.instagram.com/reel/Da-Dm2FJDkQ/"
+  },
+  {
+    id: "reel-11",
+    title: "High-Energy Hair Transition & Dramatic Makeover",
+    category: "Styling & Haircut",
+    duration: "0:13",
+    videoUrl: "/reels/reel-11.mp4",
+    posterUrl: "/reels/reel-11-thumb.jpg",
+    description: "Transition alert! Best hair transformation by master artist Gaurav at Dwarka Sec-6.",
+    instagramUrl: "https://www.instagram.com/reel/Dcq37OqJI74/"
+  },
+  {
+    id: "reel-12",
+    title: "Warm Caramel & Golden Glow Brunette Balayage",
+    category: "Hair Color",
+    duration: "0:28",
+    videoUrl: "/reels/reel-12.mp4",
+    posterUrl: "/reels/reel-12-thumb.jpg",
+    description: "Brown hair golden glow! Seamless dimensional honey-caramel balayage with high-voltage mirror shine.",
+    instagramUrl: "https://www.instagram.com/reel/DcbI-GxJlsX/"
+  },
+  {
+    id: "reel-13",
+    title: "Masterpiece Precision Haircut & Texture Architecture",
+    category: "Styling & Haircut",
+    duration: "0:55",
+    videoUrl: "/reels/reel-13.mp4",
+    posterUrl: "/reels/reel-13-thumb.jpg",
+    description: "A little trim, a lot of charm! Another haircut masterpiece by Gaurav in action.",
+    instagramUrl: "https://www.instagram.com/reel/DcdgSRbpYTi/"
+  },
+  {
+    id: "reel-14",
+    title: "Moon Milk Nordic Ash Blonde Transformation",
+    category: "Hair Color",
+    duration: "0:22",
+    videoUrl: "/reels/reel-14.mp4",
+    posterUrl: "/reels/reel-14-thumb.jpg",
+    description: "Moon Milk Blonde only at Gaurav Unisex Salon! Crisp, ultra-clean Scandinavian ash blonde tone.",
+    instagramUrl: "https://www.instagram.com/reel/DdJCkAgp8XW/"
+  },
+  {
+    id: "reel-15",
+    title: "Timeless Mocha Brunette & Silk Velvet Blowout",
+    category: "Hair Color",
+    duration: "0:15",
+    videoUrl: "/reels/reel-15.mp4",
+    posterUrl: "/reels/reel-15-thumb.jpg",
+    description: "Just a classic Mocha Brunette! Deep rich espresso depth with reflective velvet gloss finish.",
+    instagramUrl: "https://www.instagram.com/reel/DdLynDrp6Ar/"
+  },
+  {
+    id: "reel-16",
+    title: "Creamy Vanilla Ash Blonde High-Definition Balayage",
+    category: "Hair Color",
+    duration: "0:18",
+    videoUrl: "/reels/reel-16.mp4",
+    posterUrl: "/reels/reel-16-thumb.jpg",
+    description: "Creamy Ash Blonde perfection! Master hair transformation by Gaurav with zero bleach brassiness.",
+    instagramUrl: "https://www.instagram.com/reel/DdjOOaoJINt/"
+  },
+  {
+    id: "reel-17",
+    title: "Haute Glamour Face-Framing Cut & Signature Blowout",
+    category: "Styling & Haircut",
+    duration: "0:29",
+    videoUrl: "/reels/reel-17.mp4",
+    posterUrl: "/reels/reel-17-thumb.jpg",
+    description: "Too glam to be basic, too sassy to be subtle! Tailored precision haircut and styling at Dwarka.",
+    instagramUrl: "https://www.instagram.com/reel/Degqyv4JjSQ/"
+  },
+  {
+    id: "reel-18",
+    title: "Mocha Mousse Chocolate Swirl Balayage",
+    category: "Hair Color",
+    duration: "0:25",
+    videoUrl: "/reels/reel-18.mp4",
+    posterUrl: "/reels/reel-18-thumb.jpg",
+    description: "Mocha Mousse Magic! A little coffee, a little chocolate, and a whole lot of glam by Gaurav.",
+    instagramUrl: "https://www.instagram.com/reel/DeopdnTpabq/"
+  },
+  {
+    id: "reel-19",
+    title: "Golden Beige Blonde Radiant Dimensional Melt",
+    category: "Hair Color",
+    duration: "0:28",
+    videoUrl: "/reels/reel-19.mp4",
+    posterUrl: "/reels/reel-19-thumb.jpg",
+    description: "Golden Beige Blonde! Sunlit radiance, root shadows, and seamless French balayage blending.",
+    instagramUrl: "https://www.instagram.com/reel/De4IMtCJ5ij/"
+  },
+  {
+    id: "reel-20",
+    title: "Complete Dramatic Before-to-After Hair Color Reveal",
+    category: "Hair Color",
+    duration: "0:26",
+    videoUrl: "/reels/reel-20.mp4",
+    posterUrl: "/reels/reel-20-thumb.jpg",
+    description: "From 'should we color it?' to 'WHO IS SHE?!' Jaw-dropping color transformation that deserves a replay!",
+    instagramUrl: "https://www.instagram.com/reel/Dcx7sYdJcvM/"
   }
 ];
 
