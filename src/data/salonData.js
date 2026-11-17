@@ -546,8 +546,8 @@ export const SERVICES = [
   {
     id: "gaurav-haircut",
     category: "styling",
-    title: "Gaurav's Signature Haircut & Blow Dry",
-    subtitle: "Architectural face-framing cut, wash, and blow dry styling by Founder Gaurav",
+    title: "Gaurav's Haircut",
+    subtitle: "Architectural face-framing cut, wash, and signature blow dry finish",
     duration: "45 - 60 mins",
     startingPrice: "₹600",
     isPopular: true,
@@ -557,7 +557,7 @@ export const SERVICES = [
   {
     id: "highlights-full-global",
     category: "color",
-    title: "Highlights (Full Global) & Advanced Color",
+    title: "Highlights (Full Global)",
     subtitle: "Multidimensional full-head foil highlights, gloss toning, and mirror-shine finish",
     duration: "180 - 240 mins",
     startingPrice: "₹5,500",
@@ -566,9 +566,9 @@ export const SERVICES = [
     features: ["Global highlights or fusion shades", "Plex bond protect included", "Custom gloss toner & blowout"]
   },
   {
-    id: "nanoplastia-treatment",
+    id: "nanoplastia",
     category: "treatments",
-    title: "Nanoplastia & Silk Hair Treatment",
+    title: "Nanoplastia",
     subtitle: "Organic amino acid deep restructuring for intense frizz-control and liquid glass gloss",
     duration: "150 - 210 mins",
     startingPrice: "₹10,000",
@@ -654,31 +654,31 @@ export const SERVICES = [
     features: ["Warm therapeutic oils", "Dead sea salt body buff", "Deep muscle stress relief"]
   },
   {
-    id: "mens-adv-haircut-beard",
+    id: "mens-adv-haircut",
     category: "styling",
-    title: "Men's Adv. Haircut & Beard Maintain",
-    subtitle: "Precision scissor-over-comb cut, beard line sculpting, wash and styling",
-    duration: "45 mins",
+    title: "Adv. Hair Cut",
+    subtitle: "Precision scissor-over-comb cut, perimeter shaping & styling",
+    duration: "30 - 45 mins",
     startingPrice: "₹500",
     isPopular: true,
     image: "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80",
     features: ["Razor edge line-up", "Hot towel refresh", "Premium matte finish pomade"]
   },
   {
-    id: "mens-casmara-facial",
-    category: "facials",
-    title: "Men's Casmara Luxury Facial & Clean Up",
-    subtitle: "Cellular rejuvenation peel-off mask, extraction, and deep skin detox",
-    duration: "60 mins",
-    startingPrice: "₹3,500",
+    id: "mens-beard-maintain",
+    category: "styling",
+    title: "Beard Maintain",
+    subtitle: "Beard sculpting, razor cheek line-up, trim & hydration",
+    duration: "20 - 30 mins",
+    startingPrice: "₹150",
     isPopular: true,
-    image: "https://images.unsplash.com/photo-1512290900672-1f55b9e078c1?auto=format&fit=crop&w=800&q=80",
-    features: ["Casmara algae mask", "Deep blackhead removal", "Neck & temple acupressure"]
+    image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=800&q=80",
+    features: ["Beard contouring", "Hot foam lather", "Soothing botanical aftershave"]
   },
   {
     id: "mens-body-massage-60",
     category: "spa",
-    title: "Men's Full Body Massage (60 Min)",
+    title: "Full Body Massage (60 Min)",
     subtitle: "Holistic deep-tissue destress therapy with nourishing olive and almond oils",
     duration: "60 mins",
     startingPrice: "₹2,000",

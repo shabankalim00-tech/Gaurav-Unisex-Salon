@@ -34,12 +34,12 @@ export default function Home() {
 
   // 6 Iconic Services: Top 3 for Women, Bottom 3 for Men (matching official rate cards)
   const editorialServices = [
-    // --- TOP 3: WOMEN ---
+    // --- TOP 3: WOMEN (Exact names & rates from Ladies Rate Cards) ---
     {
       id: 'gaurav-haircut',
       gender: 'women',
-      tag: "Women's Styling",
-      title: "Gaurav's Haircut",
+      tag: "Women",
+      title: "GAURAV'S HAIRCUT",
       subtitle: 'Architectural face-framing cut, wash & signature blow dry finish',
       icon: Scissors,
       price: '₹600'
@@ -47,45 +47,45 @@ export default function Home() {
     {
       id: 'highlights-full-global',
       gender: 'women',
-      tag: "Women's Color",
-      title: 'Highlights (Full Global)',
+      tag: "Women",
+      title: 'HIGHLIGHTS (FULL GLOBAL)',
       subtitle: 'Full-head dimensional foil highlights, root melt & gloss toner',
       icon: Sparkles,
-      price: 'From ₹5,500'
+      price: '₹5,500'
     },
     {
-      id: 'nanoplastia-treatment',
+      id: 'nanoplastia',
       gender: 'women',
-      tag: "Women's Treatment",
-      title: 'Nanoplastia & Botox',
+      tag: "Women",
+      title: 'NANOPLASTIA',
       subtitle: 'Organic amino-acid deep fiber restructuring & mirror gloss',
       icon: ShieldCheck,
-      price: 'From ₹5,500'
+      price: '₹10,000'
     },
-    // --- BOTTOM 3: MEN ---
+    // --- BOTTOM 3: MEN (Exact names & rates from Men's Rate Cards) ---
     {
-      id: 'mens-adv-haircut-beard',
+      id: 'mens-adv-haircut',
       gender: 'men',
-      tag: "Men's Grooming",
-      title: "Adv. Haircut & Beard",
+      tag: "Men",
+      title: 'ADV. HAIR CUT',
       subtitle: 'Precision scissor fade, razor beard sculpting & hot towel finish',
       icon: Scissors,
       price: '₹500'
     },
     {
-      id: 'mens-casmara-facial',
+      id: 'mens-beard-maintain',
       gender: 'men',
-      tag: "Men's Skincare",
-      title: 'Casmara Facial & D-Tan',
-      subtitle: 'Cellular algae detox, deep pore extraction & O3+ skin brightening',
-      icon: Hand,
-      price: '₹3,500'
+      tag: "Men",
+      title: 'BEARD MAINTAIN',
+      subtitle: 'Beard sculpting, razor cheek line-up, trim & hydration',
+      icon: Sparkles,
+      price: '₹150'
     },
     {
       id: 'mens-body-massage-60',
       gender: 'men',
-      tag: "Men's Wellness",
-      title: 'Full Body Massage (60 Min)',
+      tag: "Men",
+      title: 'FULL BODY MASSAGE (60 MIN)',
       subtitle: 'Holistic deep-tissue destress therapy with warm olive & almond oils',
       icon: Wind,
       price: '₹2,000'
