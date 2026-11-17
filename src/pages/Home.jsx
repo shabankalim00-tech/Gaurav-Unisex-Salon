@@ -18,7 +18,7 @@ import {
   Play,
   Film
 } from 'lucide-react';
-import { SALON_INFO } from '../data/salonData';
+import { SALON_INFO, SALON_REELS } from '../data/salonData';
 import BookingModal from '../components/BookingModal';
 
 export default function Home() {
