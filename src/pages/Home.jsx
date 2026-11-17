@@ -206,14 +206,18 @@ export default function Home() {
       <section className="w-full py-20 sm:py-28 px-6 sm:px-10 lg:px-16 bg-[#FAF9F6]">
         <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
           
-          {/* Left Column: Portrait Photo */}
+          {/* Left Column: Portrait Photo of Salon Owner Gaurav */}
           <div className="flex justify-center md:justify-end">
-            <div className="relative w-full max-w-sm aspect-[3/4] overflow-hidden shadow-lg border border-[#E2DFD8]">
+            <div className="relative w-full max-w-sm aspect-[3/4] overflow-hidden shadow-xl border border-[#E2DFD8] group">
               <img 
-                src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=900&q=80" 
-                alt="Philosophy Hair Styling" 
-                className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
+                src="/gaurav-owner.jpg" 
+                alt="Gaurav Verma - Founder & Creative Director" 
+                className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
+              <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-5 text-white text-left">
+                <span className="text-[10px] tracking-[0.25em] uppercase font-semibold text-[#F1CD63] block">Founder &amp; Creative Director</span>
+                <h4 className="font-serif text-lg tracking-wide text-white font-medium">Gaurav Verma</h4>
+              </div>
             </div>
           </div>
 
