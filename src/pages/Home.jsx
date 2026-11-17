@@ -391,52 +391,7 @@ export default function Home() {
       </section>
 
 
-      {/* ========================================================
-          SECTION 5: MEET THE STYLIST (Matching Reference)
-          Soft muted grey tint, 2 columns: stylist left, bio right
-      ======================================================== */}
-      <section className="w-full py-20 sm:py-28 px-6 sm:px-10 lg:px-16 bg-[#F2EFEB]">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20 items-center">
-          
-          {/* Left Column: Stylist Portrait */}
-          <div className="flex justify-center md:justify-end">
-            <div className="relative w-full max-w-sm aspect-[3/4] overflow-hidden shadow-lg border border-[#DDD9D0]">
-              <img 
-                src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=80" 
-                alt="Master Stylist Gaurav" 
-                className="w-full h-full object-cover hover:scale-105 transition-transform duration-700"
-              />
-            </div>
-          </div>
 
-          {/* Right Column: Bio Copy */}
-          <div className="max-w-md space-y-6 text-left">
-            
-            <h2 className="font-serif text-3xl sm:text-4xl text-[#1E1E22] font-normal tracking-wide">
-              Meet the Stylist
-            </h2>
-
-            <p className="text-xs sm:text-sm text-[#55555C] leading-relaxed font-sans">
-              With over 12 years of runway styling, high-fashion editorial credentials, and advanced master certifications from London and Paris academies, founder Gaurav leads a collective of distinguished artisans.
-            </p>
-
-            <p className="text-xs sm:text-sm text-[#55555C] leading-relaxed font-sans">
-              His signature methodology blends French freehand balayage with precision structural cutting, ensuring every client leaves with hair that moves with effortless poise, intense shine, and timeless grace.
-            </p>
-
-            <div className="pt-2">
-              <button
-                onClick={() => setIsModalOpen(true)}
-                className="border border-[#737373] text-[#1E1E22] hover:bg-[#1E1E22] hover:text-white hover:border-[#1E1E22] text-xs tracking-[0.2em] font-medium uppercase px-7 py-3 transition-all duration-300"
-              >
-                Book with Stylist
-              </button>
-            </div>
-
-          </div>
-
-        </div>
-      </section>
 
 
       {/* ========================================================
