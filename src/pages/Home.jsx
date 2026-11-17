@@ -32,24 +32,22 @@ export default function Home() {
   const weekDays = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const timeSlots = ['10:30 AM', '12:00 PM', '02:30 PM', '04:30 PM', '06:30 PM'];
 
-  // 6 Iconic Services matching client's official unisex rate cards
+  // 6 Iconic Services: Top 3 for Women, Bottom 3 for Men (matching official rate cards)
   const editorialServices = [
+    // --- TOP 3: WOMEN ---
     {
       id: 'gaurav-haircut',
+      gender: 'women',
+      tag: "Women's Styling",
       title: "Gaurav's Haircut",
       subtitle: 'Architectural face-framing cut, wash & signature blow dry finish',
       icon: Scissors,
       price: '₹600'
     },
     {
-      id: 'mens-adv-haircut',
-      title: "Men's Adv. Haircut & Beard",
-      subtitle: 'Precision scissor fade, razor beard sculpting & hot towel finish',
-      icon: Scissors,
-      price: '₹500'
-    },
-    {
       id: 'highlights-full-global',
+      gender: 'women',
+      tag: "Women's Color",
       title: 'Highlights (Full Global)',
       subtitle: 'Full-head dimensional foil highlights, root melt & gloss toner',
       icon: Sparkles,
@@ -57,24 +55,40 @@ export default function Home() {
     },
     {
       id: 'nanoplastia-treatment',
+      gender: 'women',
+      tag: "Women's Treatment",
       title: 'Nanoplastia & Botox',
       subtitle: 'Organic amino-acid deep fiber restructuring & mirror gloss',
       icon: ShieldCheck,
       price: 'From ₹5,500'
     },
+    // --- BOTTOM 3: MEN ---
     {
-      id: 'hydra-facial',
-      title: 'Hydra & Casmara Facial',
-      subtitle: 'Vortex extraction, cellular algae mask & antioxidant infusion',
-      icon: Hand,
-      price: 'From ₹3,500'
+      id: 'mens-adv-haircut-beard',
+      gender: 'men',
+      tag: "Men's Grooming",
+      title: "Adv. Haircut & Beard",
+      subtitle: 'Precision scissor fade, razor beard sculpting & hot towel finish',
+      icon: Scissors,
+      price: '₹500'
     },
     {
-      id: 'bombini-ice-cream',
-      title: 'Ice Cream Mani & Pedi',
-      subtitle: 'Bombini aroma fizz bath, whipped berry scrub & reflexology',
-      icon: Droplet,
-      price: '₹1,500'
+      id: 'mens-casmara-facial',
+      gender: 'men',
+      tag: "Men's Skincare",
+      title: 'Casmara Facial & D-Tan',
+      subtitle: 'Cellular algae detox, deep pore extraction & O3+ skin brightening',
+      icon: Hand,
+      price: '₹3,500'
+    },
+    {
+      id: 'mens-body-massage-60',
+      gender: 'men',
+      tag: "Men's Wellness",
+      title: 'Full Body Massage (60 Min)',
+      subtitle: 'Holistic deep-tissue destress therapy with warm olive & almond oils',
+      icon: Wind,
+      price: '₹2,000'
     }
   ];
 
@@ -256,9 +270,14 @@ export default function Home() {
                   className="service-outline-card p-8 flex flex-col items-center justify-between text-center min-h-[220px] cursor-pointer group"
                 >
                   {/* Minimalist Line Icon */}
-                  <div className="w-12 h-12 flex items-center justify-center mb-5 text-white/90 group-hover:scale-110 transition-transform">
+                  <div className="w-12 h-12 flex items-center justify-center mb-4 text-white/90 group-hover:scale-110 transition-transform">
                     <IconComponent className="w-7 h-7 stroke-[1.25]" />
                   </div>
+
+                  {/* Tag: Women / Men */}
+                  <span className="text-[10px] tracking-[0.22em] uppercase font-semibold text-white/75 mb-1.5">
+                    {service.tag}
+                  </span>
 
                   {/* Title */}
                   <h3 className="font-serif text-lg tracking-wider text-white font-normal uppercase mb-2">
