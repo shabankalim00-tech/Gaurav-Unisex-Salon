@@ -14,7 +14,9 @@ import {
   Hand, 
   ShieldCheck, 
   ArrowRight,
-  CheckCircle2
+  CheckCircle2,
+  Play,
+  Film
 } from 'lucide-react';
 import { SALON_INFO } from '../data/salonData';
 import BookingModal from '../components/BookingModal';
@@ -92,43 +94,43 @@ export default function Home() {
     }
   ];
 
-  // 6 Hairstyle Transformations for Portfolio Gallery matching reference
+  // 6 Real Client Video Transformations for Portfolio Gallery
   const portfolioItems = [
     {
-      id: 1,
-      title: 'Honey Sun-Kissed Balayage',
-      category: 'Dimensional Color',
-      image: 'https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=800&q=80'
+      id: 'reel-1',
+      title: "Gaurav's Signature Haircut",
+      category: 'Styling & Haircut',
+      image: '/reels/reel-1-thumb.jpg'
     },
     {
-      id: 2,
-      title: 'Glossy Brunette Blowout',
-      category: 'Volume & Texture',
-      image: 'https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&w=800&q=80'
+      id: 'reel-5',
+      title: 'Sunset Copper Mirror Gloss',
+      category: 'Hair Color',
+      image: '/reels/reel-5-thumb.jpg'
     },
     {
-      id: 3,
-      title: 'Parisian French Bob',
-      category: 'Architectural Cut',
-      image: 'https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?auto=format&fit=crop&w=800&q=80'
+      id: 'reel-3',
+      title: 'Curtain Layers & Blowout',
+      category: 'Styling & Blow Dry',
+      image: '/reels/reel-3-thumb.jpg'
     },
     {
-      id: 4,
-      title: 'Caramel Layered Movement',
-      category: 'Balayage Waves',
-      image: 'https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3?auto=format&fit=crop&w=800&q=80'
+      id: 'reel-4',
+      title: 'Honey Balayage & Silk Waves',
+      category: 'Hair Color',
+      image: '/reels/reel-4-thumb.jpg'
     },
     {
-      id: 5,
-      title: 'Vanilla Champagne Blonde',
-      category: 'High-Lift Blonde',
-      image: 'https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=800&q=80'
+      id: 'reel-6',
+      title: 'Wild Orchid Color Melt',
+      category: 'Hair Color',
+      image: '/reels/reel-6-thumb.jpg'
     },
     {
-      id: 6,
-      title: 'Mocha Silk Gloss Waves',
-      category: 'Couture Styling',
-      image: 'https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=80'
+      id: 'reel-7',
+      title: 'Gaurav Unisex Salon Makeover',
+      category: 'Styling & Cut',
+      image: '/reels/reel-7-thumb.jpg'
     }
   ];
 
@@ -324,33 +326,54 @@ export default function Home() {
         <div className="max-w-6xl mx-auto text-center">
           
           {/* Section Heading */}
-          <h2 className="font-serif text-3xl sm:text-4xl text-[#1E1E22] font-normal tracking-wide uppercase mb-12">
-            Portfolio Gallery
-          </h2>
+          <div className="space-y-2 mb-12">
+            <span className="text-[10px] sm:text-xs font-semibold tracking-[0.25em] uppercase text-[#B89248] block">
+              ✦ Real In-Salon Client Transformations ✦
+            </span>
+            <h2 className="font-serif text-3xl sm:text-4xl text-[#1E1E22] font-normal tracking-wide uppercase">
+              Portfolio Gallery
+            </h2>
+          </div>
 
-          {/* 3x2 Grid of 6 Photos */}
+          {/* 3x2 Grid of 6 Real Video Reels */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {portfolioItems.map((item) => (
-              <div 
+              <Link 
+                to="/gallery"
                 key={item.id}
-                className="group relative aspect-[3/4] overflow-hidden bg-[#ECE8E1] border border-[#E2DFD8] shadow-sm cursor-pointer"
+                className="group relative aspect-[9/14] sm:aspect-[3/4] overflow-hidden bg-[#ECE8E1] border border-[#E2DFD8] shadow-sm hover:shadow-xl transition-all duration-300 cursor-pointer block rounded-md"
               >
                 <img 
                   src={item.image} 
                   alt={item.title} 
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
+
+                {/* Top Badge */}
+                <div className="absolute top-3 left-3 z-10">
+                  <span className="px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md text-[10px] tracking-wider uppercase font-semibold text-[#F1CD63] border border-white/10 flex items-center gap-1">
+                    <Film className="w-3 h-3" />
+                    <span>{item.category}</span>
+                  </span>
+                </div>
+
+                {/* Center Play Icon Overlay */}
+                <div className="absolute inset-0 flex items-center justify-center pointer-events-none">
+                  <div className="w-12 h-12 rounded-full bg-black/50 backdrop-blur-md border border-[#F1CD63] text-[#F1CD63] flex items-center justify-center shadow-lg group-hover:scale-110 group-hover:bg-[#B89248] group-hover:text-white transition-all duration-300">
+                    <Play className="w-5 h-5 ml-0.5 fill-current" />
+                  </div>
+                </div>
                 
                 {/* Subtle Editorial Overlay on Hover */}
-                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6 text-left">
+                <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-transparent flex flex-col justify-end p-5 text-left">
                   <span className="text-[10px] tracking-[0.25em] text-[#F1CD63] uppercase font-sans font-semibold">
-                    {item.category}
+                    Watch Reel &bull; Gaurav Salon
                   </span>
                   <h4 className="font-serif text-white text-base tracking-wide mt-1">
                     {item.title}
                   </h4>
                 </div>
-              </div>
+              </Link>
             ))}
           </div>
 
@@ -358,9 +381,9 @@ export default function Home() {
           <div className="mt-12">
             <Link
               to="/gallery"
-              className="inline-block border border-[#737373] text-[#1E1E22] hover:bg-[#1E1E22] hover:text-white hover:border-[#1E1E22] text-xs tracking-[0.2em] font-medium uppercase px-7 py-3 transition-all duration-300"
+              className="inline-block border border-[#737373] text-[#1E1E22] hover:bg-[#1E1E22] hover:text-white hover:border-[#1E1E22] text-xs tracking-[0.2em] font-medium uppercase px-8 py-3.5 transition-all duration-300"
             >
-              View Complete Lookbook
+              Watch All Video Reels ({SALON_REELS.length})
             </Link>
           </div>
 

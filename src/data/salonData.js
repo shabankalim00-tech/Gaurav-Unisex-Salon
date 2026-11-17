@@ -699,6 +699,80 @@ export const SERVICES = [
   }
 ];
 
+// OFFICIAL CLIENT REELS & VIDEO TRANSFORMATIONS (DOWNLOADED LOCAL MP4 VIDEOS)
+export const SALON_REELS = [
+  {
+    id: "reel-1",
+    title: "Gaurav's Signature Haircut & Fringe Styling",
+    category: "Styling & Haircut",
+    duration: "0:26",
+    videoUrl: "/reels/reel-1.mp4",
+    posterUrl: "/reels/reel-1-thumb.jpg",
+    description: "Master precision fringe styling and architectural haircut contouring by salon founder Gaurav.",
+    instagramUrl: "https://www.instagram.com/reel/DYEtPDopRVD/"
+  },
+  {
+    id: "reel-2",
+    title: "Client Hair Diagnostic & Texture Makeover",
+    category: "Consultation & Cut",
+    duration: "1:03",
+    videoUrl: "/reels/reel-2.mp4",
+    posterUrl: "/reels/reel-2-thumb.jpg",
+    description: "In-depth texture analysis, facial proportion diagnostic, and bespoke haircut styling consultation.",
+    instagramUrl: "https://www.instagram.com/reel/DZSIJ5MJ0yz/"
+  },
+  {
+    id: "reel-3",
+    title: "Voluminous Curtain Layers & Blowout",
+    category: "Styling & Blow Dry",
+    duration: "0:41",
+    videoUrl: "/reels/reel-3.mp4",
+    posterUrl: "/reels/reel-3-thumb.jpg",
+    description: "Flawless face-framing curtain layers with signature bouncy blowout volume and natural movement.",
+    instagramUrl: "https://www.instagram.com/reel/DZzuTWJJ8dN/"
+  },
+  {
+    id: "reel-4",
+    title: "Dimensional Honey Balayage & Silk Waves",
+    category: "Hair Color",
+    duration: "0:06",
+    videoUrl: "/reels/reel-4.mp4",
+    posterUrl: "/reels/reel-4-thumb.jpg",
+    description: "Seamless multi-tonal honey blonde balayage ribbons, root melt, and glossy couture waves.",
+    instagramUrl: "https://www.instagram.com/reel/DapuXBIJia3/"
+  },
+  {
+    id: "reel-5",
+    title: "Sunset Copper Mirror Gloss Transformation",
+    category: "Hair Color",
+    duration: "0:11",
+    videoUrl: "/reels/reel-5.mp4",
+    posterUrl: "/reels/reel-5-thumb.jpg",
+    description: "Ultra-sleek, radiant Sunset Copper global hair color with liquid mirror glass reflection.",
+    instagramUrl: "https://www.instagram.com/reel/DdrK7jMtHbh/"
+  },
+  {
+    id: "reel-6",
+    title: "Wild Orchid Dimensional Color Melt",
+    category: "Hair Color",
+    duration: "0:19",
+    videoUrl: "/reels/reel-6.mp4",
+    posterUrl: "/reels/reel-6-thumb.jpg",
+    description: "Deep rich Wild Orchid violet-plum balayage with high-definition curl bounce and shine.",
+    instagramUrl: "https://www.instagram.com/reel/DfmBFnUpvw1/"
+  },
+  {
+    id: "reel-7",
+    title: "Gaurav Unisex Salon Client Transformation",
+    category: "Styling & Haircut",
+    duration: "1:08",
+    videoUrl: "/reels/reel-7.mp4",
+    posterUrl: "/reels/reel-7-thumb.jpg",
+    description: "Cheerful salon experience, precision haircut, and master styling with founder Gaurav.",
+    instagramUrl: "https://www.instagram.com/reel/DZ4eptEpkJA/"
+  }
+];
+
 // REAL, BELIEVABLE, AND BEAUTIFULLY MATCHED SALON TRANSFORMATIONS
 export const TRANSFORMATIONS = [
   {
