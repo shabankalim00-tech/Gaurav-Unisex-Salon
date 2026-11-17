@@ -16,7 +16,7 @@ export const SALON_INFO = {
 
 // CATEGORIES FOR FILTERING
 export const SERVICE_CATEGORIES = [
-  { id: "all", name: "All Ladies Services" },
+  { id: "all", name: "All Services" },
   { id: "styling", name: "Styling & Haircuts" },
   { id: "color", name: "Hair Color & Highlights" },
   { id: "treatments", name: "Keratin, Botox & Nanoplastia" },
@@ -322,6 +322,225 @@ export const LADIES_MENU_CARDS = [
   }
 ];
 
+// OFFICIAL CLIENT GENTLEMEN'S RATE CARD ARCH-SECTIONS (FROM THE 7 MEN'S MENU CARDS)
+export const MENS_MENU_CARDS = [
+  {
+    id: "men-card-1",
+    cardTitle: "Styling, Head & Body Massage",
+    groups: [
+      {
+        title: "STYLING",
+        items: [
+          { name: "Hair Cut", price: 200 },
+          { name: "Adv. Hair Cut", price: 500, isFeatured: true },
+          { name: "Clean Shave", price: 100 },
+          { name: "Beard Maintain", price: 150, isFeatured: true },
+          { name: "Clean Head", price: 1100 }
+        ]
+      },
+      {
+        title: "HEAD MASSAGE",
+        items: [
+          { name: "Olive Oil", price: 500 },
+          { name: "Almond Oil", price: 500 },
+          { name: "Coconut Oil", price: 500 }
+        ]
+      },
+      {
+        title: "BODY MASSAGE",
+        items: [
+          { name: "Full Body Massage (30 Min)", price: 1000 },
+          { name: "Full Body Massage (45 Min)", price: 1500 },
+          { name: "Full Body Massage (60 Min)", price: 2000, isFeatured: true }
+        ]
+      }
+    ]
+  },
+  {
+    id: "men-card-2",
+    cardTitle: "Hair Color, Treatments & Hair Spa",
+    groups: [
+      {
+        title: "HAIR COLOR",
+        items: [
+          { name: "Hair TouchUp", price: 1000 },
+          { name: "Fushion Shades", price: 2000, isFeatured: true }
+        ]
+      },
+      {
+        title: "TREATMENTS",
+        items: [
+          { name: "Moisture Kick Treatment", price: 1500 },
+          { name: "Color Fizz Treatment", price: 1500 },
+          { name: "Naturica Treatment", price: 2000, isFeatured: true },
+          { name: "Macadamia Treatment", price: 2000 },
+          { name: "Others*", price: 2000 }
+        ]
+      },
+      {
+        title: "HAIR SPA",
+        items: [
+          { name: "Moisture Kick Spa", price: 1000 },
+          { name: "Color Fizz Spa", price: 1000 },
+          { name: "Fibre Flax Spa", price: 1200 },
+          { name: "Naturica Spa", price: 1500, isFeatured: true },
+          { name: "Macadamia Spa", price: 1500 },
+          { name: "Others*", price: 2000 }
+        ]
+      }
+    ]
+  },
+  {
+    id: "men-card-3",
+    cardTitle: "D-Tan, Power Mask & Clean Up",
+    groups: [
+      {
+        title: "D-TAN",
+        items: [
+          { name: "Raaga", price: 500 },
+          { name: "O3+", price: 700, isFeatured: true },
+          { name: "Skinora", price: 750 }
+        ]
+      },
+      {
+        title: "POWER MASK",
+        items: [
+          { name: "Sara", price: 550 },
+          { name: "O3+", price: 650 },
+          { name: "Casmara", price: 1000, isFeatured: true }
+        ]
+      },
+      {
+        title: "CLEAN UP",
+        items: [
+          { name: "Hyderation CleanUp", price: 600 },
+          { name: "Lotus", price: 1000 },
+          { name: "O3+", price: 1500 },
+          { name: "Casmara", price: 2000, isFeatured: true }
+        ]
+      }
+    ]
+  },
+  {
+    id: "men-card-4",
+    cardTitle: "Facial & Face Bleach",
+    groups: [
+      {
+        title: "FACIAL",
+        items: [
+          { name: "Hyderation Facial", price: 1000 },
+          { name: "Lotus", price: 2000 },
+          { name: "Skinora", price: 2500 },
+          { name: "O3+", price: 2500 },
+          { name: "Casmara", price: 3500, isFeatured: true },
+          { name: "Others*", price: 5000 }
+        ]
+      },
+      {
+        title: "FACE BLEACH",
+        items: [
+          { name: "Oxy", price: 400 },
+          { name: "Schwarzkopf", price: 600 },
+          { name: "O3+", price: 700 },
+          { name: "Ozone", price: 700 },
+          { name: "Skinora", price: 700 }
+        ]
+      }
+    ]
+  },
+  {
+    id: "men-card-5",
+    cardTitle: "Body Hands Work & Body Waxing",
+    groups: [
+      {
+        title: "BODY HANDS WORK",
+        items: [
+          { name: "Half Hands Bleach", price: 300 },
+          { name: "Half Legs Bleach", price: 400 },
+          { name: "Hands Bleach", price: 600 },
+          { name: "Legs Bleach", price: 700 },
+          { name: "Full Body Bleach", price: 2500 },
+          { name: "Full Body Polishing", price: 3000 },
+          { name: "Full Body Polishing (Adv.)", price: 5000, isFeatured: true }
+        ]
+      },
+      {
+        title: "BODY WAXING",
+        items: [
+          { name: "Underarms", price: 200 },
+          { name: "Full Arms", price: 700 },
+          { name: "Full Legs", price: 900 },
+          { name: "Full Front", price: 1200 },
+          { name: "Full Back", price: 1200 },
+          { name: "Full Body Wax", price: 4000, isFeatured: true }
+        ]
+      }
+    ]
+  },
+  {
+    id: "men-card-6",
+    cardTitle: "Manicure, Pedicure & Ice Cream Spa",
+    groups: [
+      {
+        title: "MANICURE",
+        items: [
+          { name: "Manicure", price: 500 },
+          { name: "Lotus Manicure", price: 850 },
+          { name: "Fruti Manicure", price: 1000 }
+        ]
+      },
+      {
+        title: "PEDICURE",
+        items: [
+          { name: "Pedicure", price: 500 },
+          { name: "Lotus Pedicure", price: 850 },
+          { name: "Fruti Pedicure", price: 1000 }
+        ]
+      },
+      {
+        title: "BOMBINI - THE ICE CREAM",
+        items: [
+          { name: "Ice Cream Mani", price: 1500, isFeatured: true },
+          { name: "Ice Cream Pedi", price: 1500, isFeatured: true }
+        ]
+      },
+      {
+        title: "AVL",
+        items: [
+          { name: "Mani Cruise", price: 2500 },
+          { name: "Pedi Cruise", price: 2500 }
+        ]
+      }
+    ]
+  },
+  {
+    id: "men-card-7",
+    cardTitle: "Alga Spa & PediCalm Wellness",
+    groups: [
+      {
+        title: "ALGA",
+        items: [
+          { name: "Alga Mani", price: 2500 },
+          { name: "Alga Pedi", price: 2500 }
+        ]
+      },
+      {
+        title: "PEDICALM",
+        items: [
+          { name: "Calm Lemon Spa Mani", price: 1200 },
+          { name: "Calm Lemon Spa Pedi", price: 1200 },
+          { name: "Calm D-Tanicure Mani", price: 1500 },
+          { name: "Calm D-Tanicure Pedi", price: 1500 },
+          { name: "Calm Hydra Mani", price: 2000 },
+          { name: "Calm Hydra Pedi", price: 2000 },
+          { name: "Calm Glyco Mani", price: 3000 },
+          { name: "Calm Glyco Pedi", price: 3000 }
+        ]
+      }
+    ]
+  }
+];
+
 // FEATURED SIGNATURE SERVICES (Representing the best of their real menu)
 export const SERVICES = [
   {
@@ -433,6 +652,50 @@ export const SERVICES = [
     isPopular: false,
     image: "https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=800&q=80",
     features: ["Warm therapeutic oils", "Dead sea salt body buff", "Deep muscle stress relief"]
+  },
+  {
+    id: "mens-adv-haircut-beard",
+    category: "styling",
+    title: "Men's Adv. Haircut & Beard Maintain",
+    subtitle: "Precision scissor-over-comb cut, beard line sculpting, wash and styling",
+    duration: "45 mins",
+    startingPrice: "₹500",
+    isPopular: true,
+    image: "https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=800&q=80",
+    features: ["Razor edge line-up", "Hot towel refresh", "Premium matte finish pomade"]
+  },
+  {
+    id: "mens-casmara-facial",
+    category: "facials",
+    title: "Men's Casmara Luxury Facial & Clean Up",
+    subtitle: "Cellular rejuvenation peel-off mask, extraction, and deep skin detox",
+    duration: "60 mins",
+    startingPrice: "₹3,500",
+    isPopular: true,
+    image: "https://images.unsplash.com/photo-1512290900672-1f55b9e078c1?auto=format&fit=crop&w=800&q=80",
+    features: ["Casmara algae mask", "Deep blackhead removal", "Neck & temple acupressure"]
+  },
+  {
+    id: "mens-body-massage-60",
+    category: "spa",
+    title: "Men's Full Body Massage (60 Min)",
+    subtitle: "Holistic deep-tissue destress therapy with nourishing olive and almond oils",
+    duration: "60 mins",
+    startingPrice: "₹2,000",
+    isPopular: true,
+    image: "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?auto=format&fit=crop&w=800&q=80",
+    features: ["Custom oil blend", "Muscle tension release", "Warm herbal towel wipe"]
+  },
+  {
+    id: "mens-body-polishing-adv",
+    category: "spa",
+    title: "Men's Full Body Polishing (Adv.)",
+    subtitle: "Complete body scrub exfoliation, dead skin removal, and glowing skin polish",
+    duration: "90 mins",
+    startingPrice: "₹5,000",
+    isPopular: false,
+    image: "https://images.unsplash.com/photo-1600334089648-b0d9d3028eb2?auto=format&fit=crop&w=800&q=80",
+    features: ["Exfoliating crystal scrub", "Full body glow wrap", "Hydrating mineral finish"]
   }
 ];
 

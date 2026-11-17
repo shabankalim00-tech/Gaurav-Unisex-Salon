@@ -8,12 +8,14 @@ import {
   LayoutGrid,
   Check,
   ChevronRight,
-  Phone
+  Phone,
+  ArrowRight
 } from 'lucide-react';
 import { 
   SERVICES, 
   SERVICE_CATEGORIES, 
   LADIES_MENU_CARDS, 
+  MENS_MENU_CARDS,
   SALON_INFO, 
   FAQS 
 } from '../data/salonData';
@@ -21,6 +23,7 @@ import ServiceCard from '../components/ServiceCard';
 import BookingModal from '../components/BookingModal';
 
 export default function Services() {
+  const [gender, setGender] = useState('ladies'); // 'ladies' | 'mens'
   const [viewMode, setViewMode] = useState('menuCards'); // 'menuCards' | 'cards'
   const [activeCategory, setActiveCategory] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
@@ -33,23 +36,19 @@ export default function Services() {
   };
 
   const handleItemWhatsApp = (itemName, price) => {
+    const menuLabel = gender === 'ladies' ? "Ladies Menu" : "Gentlemen's Menu";
     const text = encodeURIComponent(
-      `Hi Gaurav Unisex Salon, I would like to book an appointment for *${itemName}* (₹${price}). Please let me know available slots.`
+      `Hi Gaurav Unisex Salon, I would like to book an appointment for *${itemName}* (₹${price}) from the *${menuLabel}*. Please let me know available slots.`
     );
     window.open(`https://wa.me/${SALON_INFO.whatsappNumber}?text=${text}`, '_blank');
   };
 
-  // Filter featured cards
-  const filteredFeaturedServices = SERVICES.filter(service => {
-    const matchesCategory = activeCategory === 'all' || service.category === activeCategory;
-    const matchesSearch = service.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                          service.subtitle.toLowerCase().includes(searchQuery.toLowerCase()) ||
-                          (service.features && service.features.some(f => f.toLowerCase().includes(searchQuery.toLowerCase())));
-    return matchesCategory && matchesSearch;
-  });
+  // Active dataset depending on selected gender
+  const currentMenuCards = gender === 'ladies' ? LADIES_MENU_CARDS : MENS_MENU_CARDS;
+  const alternateMenuCards = gender === 'ladies' ? MENS_MENU_CARDS : LADIES_MENU_CARDS;
 
-  // Filter Rate Card Arch-cards based on search query
-  const filteredMenuCards = LADIES_MENU_CARDS.map(card => {
+  // Filter helper for Rate Card Arch-cards based on search query
+  const filterCards = (cards) => cards.map(card => {
     if (!searchQuery.trim()) return card;
     const filteredGroups = card.groups.map(group => {
       const filteredItems = group.items.filter(item => 
@@ -62,74 +61,170 @@ export default function Services() {
     return { ...card, groups: filteredGroups };
   }).filter(card => card.groups.length > 0);
 
+  const filteredMenuCards = filterCards(currentMenuCards);
+  const alternateMatches = filterCards(alternateMenuCards);
+  const alternateMatchesCount = alternateMatches.reduce(
+    (acc, c) => acc + c.groups.reduce((gAcc, g) => gAcc + g.items.length, 0), 0
+  );
+
+  // Filter featured cards for viewMode === 'cards'
+  const filteredFeaturedServices = SERVICES.filter(service => {
+    const matchesCategory = activeCategory === 'all' || service.category === activeCategory;
+    const matchesSearch = service.title.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                          service.subtitle.toLowerCase().includes(searchQuery.toLowerCase()) ||
+                          (service.features && service.features.some(f => f.toLowerCase().includes(searchQuery.toLowerCase())));
+    return matchesCategory && matchesSearch;
+  });
+
+  const totalServicesInActive = currentMenuCards.reduce(
+    (acc, c) => acc + c.groups.reduce((gAcc, g) => gAcc + g.items.length, 0), 0
+  );
+
   return (
     <div className="bg-[#FAF9F6] text-[#333338] space-y-16 pb-24">
       
-      {/* 1. High-Impact Photographic Header Banner (Clear & Rich) */}
-      <section className="relative py-28 sm:py-36 text-center overflow-hidden flex items-center justify-center border-b border-[#E2DFD8]">
+      {/* 1. High-Impact Photographic Header Banner (Adapts to Active Gender) */}
+      <section className="relative py-24 sm:py-32 text-center overflow-hidden flex items-center justify-center border-b border-[#E2DFD8]">
         {/* Full-width Rich Background Image - Clearly Visible */}
         <img 
-          src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1920&q=85" 
-          alt="Luxury Ladies Salon Services" 
-          className="absolute inset-0 w-full h-full object-cover object-center scale-105"
+          key={gender}
+          src={
+            gender === 'ladies'
+              ? "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1920&q=85"
+              : "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1920&q=85"
+          }
+          alt={gender === 'ladies' ? "Luxury Ladies Salon Services" : "Distinguished Gentlemen's Grooming"} 
+          className="absolute inset-0 w-full h-full object-cover object-center scale-105 transition-opacity duration-700"
         />
         {/* Balanced Cinematic Tint: Photo is sharp and visible, text pops cleanly */}
         <div className="absolute inset-0 bg-black/40 backdrop-brightness-[0.9] bg-gradient-to-b from-black/55 via-black/30 to-black/65" />
 
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-3 relative z-10 text-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4 relative z-10 text-white">
+          
+          {/* Subheading / Category Tag */}
           <div className="inline-flex items-center gap-2 text-xs text-[#F1CD63] font-semibold uppercase tracking-[0.25em] drop-shadow-md">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>Ladies Exclusive Salon Menu &amp; Rate Card</span>
+            <span>
+              {gender === 'ladies' 
+                ? "Ladies Exclusive Salon Menu (9 Rate Cards)" 
+                : "Gentlemen's Exclusive Grooming Tariff (7 Rate Cards)"}
+            </span>
           </div>
+
+          {/* Luxury Headline */}
           <h1 className="text-4xl sm:text-6xl font-serif text-white font-light tracking-wide drop-shadow-xl">
-            Ladies Services &amp; Tariff
+            {gender === 'ladies' ? "Ladies Services & Tariff" : "Gentlemen's Services & Tariff"}
           </h1>
+
+          {/* Subtitle */}
           <p className="text-xs sm:text-base text-white/95 max-w-2xl mx-auto font-sans leading-relaxed drop-shadow-md">
-            Official service menu featuring bespoke styling, hair coloring, nanoplastia, hydra facials, Rica waxing, and luxury manicure-pedicure rituals.
+            {gender === 'ladies'
+              ? "Official rate cards featuring bespoke haircuts, dimensional color, nanoplastia, hydra facials, Rica waxing, and luxury manicure-pedicure rituals."
+              : "Official rate cards featuring precision haircuts, clean shaves, beard maintain, head & body massage, Casmara cleanups, D-Tan, and executive spa rituals."}
           </p>
+
+          {/* Elevated Gender Switcher Tabs in Hero */}
+          <div className="pt-3 flex items-center justify-center">
+            <div className="inline-flex p-1.5 bg-black/55 backdrop-blur-md rounded-full border border-white/20 shadow-2xl">
+              <button
+                onClick={() => setGender('ladies')}
+                className={`flex items-center gap-2 px-6 sm:px-8 py-2.5 rounded-full text-xs sm:text-sm font-semibold tracking-wider uppercase transition-all duration-300 ${
+                  gender === 'ladies'
+                    ? 'bg-[#B89248] text-white shadow-lg scale-105'
+                    : 'text-white/80 hover:text-white'
+                }`}
+              >
+                <span>👩 Ladies Menu (9 Cards)</span>
+              </button>
+              <button
+                onClick={() => setGender('mens')}
+                className={`flex items-center gap-2 px-6 sm:px-8 py-2.5 rounded-full text-xs sm:text-sm font-semibold tracking-wider uppercase transition-all duration-300 ${
+                  gender === 'mens'
+                    ? 'bg-[#B89248] text-white shadow-lg scale-105'
+                    : 'text-white/80 hover:text-white'
+                }`}
+              >
+                <span>👨 Gentlemen's Menu (7 Cards)</span>
+              </button>
+            </div>
+          </div>
+
         </div>
       </section>
 
-      {/* 2. Controls Bar: View Mode Switcher + Live Search */}
-      <section className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-16 space-y-6">
+      {/* 2. Controls Bar: View Mode Switcher + Quick Gender Switcher + Live Search */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
         
-        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 bg-white p-3 sm:p-4 rounded-xl border border-[#E2DFD8] shadow-sm">
+        <div className="flex flex-col lg:flex-row items-center justify-between gap-4 bg-white p-3 sm:p-4 rounded-xl border border-[#E2DFD8] shadow-sm">
           
-          {/* View Mode Toggle: Official Menu Cards vs Visual Packages */}
-          <div className="flex items-center gap-1.5 bg-[#FAF9F6] p-1.5 rounded-lg border border-[#E2DFD8] w-full sm:w-auto">
+          {/* Left: Gender Selection Pills */}
+          <div className="flex items-center gap-2 w-full lg:w-auto">
+            <span className="text-[11px] font-semibold tracking-wider uppercase text-[#737373] hidden sm:inline mr-1">
+              Department:
+            </span>
+            <div className="flex items-center gap-1.5 bg-[#FAF9F6] p-1.5 rounded-lg border border-[#E2DFD8] w-full sm:w-auto">
+              <button
+                onClick={() => setGender('ladies')}
+                className={`flex-1 sm:flex-none flex items-center justify-center gap-1.5 px-4 py-2 rounded-md text-xs font-semibold tracking-wider uppercase transition-all ${
+                  gender === 'ladies'
+                    ? 'bg-[#B89248] text-white shadow-xs'
+                    : 'text-[#55555C] hover:text-[#1E1E22]'
+                }`}
+              >
+                <span>👩 Ladies (9 Cards)</span>
+              </button>
+              <button
+                onClick={() => setGender('mens')}
+                className={`flex-1 sm:flex-none flex items-center justify-center gap-1.5 px-4 py-2 rounded-md text-xs font-semibold tracking-wider uppercase transition-all ${
+                  gender === 'mens'
+                    ? 'bg-[#B89248] text-white shadow-xs'
+                    : 'text-[#55555C] hover:text-[#1E1E22]'
+                }`}
+              >
+                <span>👨 Gentlemen's (7 Cards)</span>
+              </button>
+            </div>
+          </div>
+
+          {/* Center: View Mode Toggle */}
+          <div className="flex items-center gap-1.5 bg-[#FAF9F6] p-1.5 rounded-lg border border-[#E2DFD8] w-full lg:w-auto">
             <button
               onClick={() => setViewMode('menuCards')}
               className={`flex-1 sm:flex-none flex items-center justify-center gap-2 px-4 py-2 rounded-md text-xs font-semibold tracking-wider uppercase transition-all ${
                 viewMode === 'menuCards'
-                  ? 'bg-[#B89248] text-white shadow-xs'
+                  ? 'bg-[#1E1E22] text-white shadow-xs'
                   : 'text-[#55555C] hover:text-[#1E1E22]'
               }`}
             >
               <FileText className="w-3.5 h-3.5" />
-              <span>Ladies Rate Card (Arch Design)</span>
+              <span>Rate Cards (Arch Design)</span>
             </button>
 
             <button
               onClick={() => setViewMode('cards')}
               className={`flex-1 sm:flex-none flex items-center justify-center gap-2 px-4 py-2 rounded-md text-xs font-semibold tracking-wider uppercase transition-all ${
                 viewMode === 'cards'
-                  ? 'bg-[#B89248] text-white shadow-xs'
+                  ? 'bg-[#1E1E22] text-white shadow-xs'
                   : 'text-[#55555C] hover:text-[#1E1E22]'
               }`}
             >
               <LayoutGrid className="w-3.5 h-3.5" />
-              <span>Featured Rituals</span>
+              <span>Signature Rituals</span>
             </button>
           </div>
 
-          {/* Live Search Input */}
-          <div className="relative w-full sm:w-80">
+          {/* Right: Live Search Input */}
+          <div className="relative w-full lg:w-80">
             <Search className="absolute left-3.5 top-3 w-4 h-4 text-[#B89248]" />
             <input 
               type="text" 
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search treatments (e.g. Haircut, Nanoplastia, Rica, Hydra)..."
+              placeholder={
+                gender === 'ladies'
+                  ? "Search ladies treatments (e.g. Haircut, Nanoplastia, Rica, Hydra)..."
+                  : "Search men's grooming (e.g. Hair Cut, Shave, Casmara, Massage)..."
+              }
               className="w-full bg-[#FAF9F6] border border-[#DDD9D0] rounded-lg pl-10 pr-4 py-2.5 text-xs text-[#1E1E22] placeholder-[#888890] focus:outline-none focus:border-[#B89248] font-sans"
             />
           </div>
@@ -140,18 +235,20 @@ export default function Services() {
         <div className="flex items-center justify-between flex-wrap gap-2 text-xs text-[#737373] px-2">
           <span className="flex items-center gap-1.5">
             <AlertCircle className="w-3.5 h-3.5 text-[#B89248]" />
-            <span>Prices are genuine client rates. Chemical treatments &amp; pressing curls vary according to hair length.</span>
+            <span>
+              Prices are genuine client salon rates. Chemical treatments &amp; styling vary according to hair length.
+            </span>
           </span>
           <span className="font-medium text-[#1E1E22]">
-            Total {LADIES_MENU_CARDS.reduce((acc, c) => acc + c.groups.reduce((gAcc, g) => gAcc + g.items.length, 0), 0)}+ Services Listed
+            {gender === 'ladies' ? 'Ladies Tariff' : "Gentlemen's Tariff"}: {currentMenuCards.length} Cards · {totalServicesInActive}+ Services Listed
           </span>
         </div>
 
       </section>
 
       {/* ==========================================================
-          VIEW MODE 1: OFFICIAL LADIES RATE CARD ARCH-DESIGN
-          (Directly matches the 9 arch-shaped menu cards from client!)
+          VIEW MODE 1: OFFICIAL RATE CARD ARCH-DESIGN
+          (Directly matches the arch-shaped menu cards from client!)
       ========================================================== */}
       {viewMode === 'menuCards' && (
         <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -202,7 +299,7 @@ export default function Services() {
                               key={iIdx}
                               onClick={() => handleItemWhatsApp(item.name, item.price)}
                               className="group/item flex items-baseline justify-between gap-2 py-1 px-1 rounded-sm hover:bg-[#FAF9F6] transition-colors cursor-pointer"
-                              title="Click to book via WhatsApp"
+                              title={`Click to book ${item.name} via WhatsApp`}
                             >
                               {/* Item Name */}
                               <span className="text-[#333338] group-hover/item:text-[#B89248] transition-colors font-medium flex items-center gap-1.5">
@@ -243,15 +340,31 @@ export default function Services() {
             ))}
           </div>
 
+          {/* Empty search results state with smart cross-tab switcher */}
           {filteredMenuCards.length === 0 && (
-            <div className="py-20 text-center text-[#737373]">
-              <p className="text-sm">No services found matching "{searchQuery}".</p>
-              <button 
-                onClick={() => setSearchQuery('')}
-                className="mt-3 text-xs text-[#B89248] font-semibold underline"
-              >
-                Clear Search
-              </button>
+            <div className="py-20 text-center text-[#737373] space-y-4">
+              <p className="text-sm">
+                No services found matching "<span className="text-[#1E1E22] font-semibold">{searchQuery}</span>" in {gender === 'ladies' ? "Ladies Menu" : "Gentlemen's Menu"}.
+              </p>
+              
+              {alternateMatchesCount > 0 ? (
+                <div className="pt-2">
+                  <button 
+                    onClick={() => setGender(gender === 'ladies' ? 'mens' : 'ladies')}
+                    className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#B89248] text-white text-xs font-semibold uppercase tracking-wider shadow-md hover:bg-[#1E1E22] transition-colors"
+                  >
+                    <span>Found {alternateMatchesCount} matching in {gender === 'ladies' ? "Gentlemen's Menu" : "Ladies Menu"} → Switch Menu</span>
+                    <ArrowRight className="w-4 h-4" />
+                  </button>
+                </div>
+              ) : (
+                <button 
+                  onClick={() => setSearchQuery('')}
+                  className="mt-2 text-xs text-[#B89248] font-semibold underline"
+                >
+                  Clear Search
+                </button>
+              )}
             </div>
           )}
 
@@ -315,11 +428,11 @@ export default function Services() {
               Need personalized advice for your hair or skin?
             </h3>
             <p className="text-xs sm:text-sm text-white/85 leading-relaxed font-sans">
-              Send our senior master colorist or aesthetician photos of your hair on WhatsApp for a complimentary diagnostic, shade recommendation, and preliminary quote.
+              Send our master stylist or aesthetician photos on WhatsApp for a complimentary diagnostic, texture recommendation, and personalized quote.
             </p>
           </div>
           <a
-            href={`https://wa.me/${SALON_INFO.whatsappNumber}?text=Hi%20Gaurav%20Unisex%20Salon,%20I'd%20like%20a%20ladies%20service%20consultation.`}
+            href={`https://wa.me/${SALON_INFO.whatsappNumber}?text=Hi%20Gaurav%20Unisex%20Salon,%20I'd%20like%20a%20consultation%20regarding%20services.`}
             target="_blank"
             rel="noopener noreferrer"
             className="px-7 py-3 rounded-full bg-white text-[#B89248] hover:bg-[#1E1E22] hover:text-white transition-all text-xs font-semibold uppercase tracking-widest shrink-0 flex items-center gap-2 shadow-sm"
@@ -336,7 +449,7 @@ export default function Services() {
           <h2 className="font-serif text-3xl text-[#1E1E22] font-normal tracking-wide">
             Frequently Asked Questions
           </h2>
-          <p className="text-xs text-[#737373]">Everything you need to know about our ladies services and appointments.</p>
+          <p className="text-xs text-[#737373]">Everything you need to know about our services, pricing, and appointments.</p>
         </div>
 
         <div className="space-y-4">

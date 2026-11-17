@@ -32,7 +32,7 @@ export default function Home() {
   const weekDays = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const timeSlots = ['10:30 AM', '12:00 PM', '02:30 PM', '04:30 PM', '06:30 PM'];
 
-  // 6 Iconic Services matching client's official ladies rate card
+  // 6 Iconic Services matching client's official unisex rate cards
   const editorialServices = [
     {
       id: 'gaurav-haircut',
@@ -40,6 +40,13 @@ export default function Home() {
       subtitle: 'Architectural face-framing cut, wash & signature blow dry finish',
       icon: Scissors,
       price: '₹600'
+    },
+    {
+      id: 'mens-adv-haircut',
+      title: "Men's Adv. Haircut & Beard",
+      subtitle: 'Precision scissor fade, razor beard sculpting & hot towel finish',
+      icon: Scissors,
+      price: '₹500'
     },
     {
       id: 'highlights-full-global',
@@ -57,24 +64,17 @@ export default function Home() {
     },
     {
       id: 'hydra-facial',
-      title: 'Hydra Facial',
-      subtitle: 'Medical-grade vortex extraction, antioxidant infusion & LED therapy',
+      title: 'Hydra & Casmara Facial',
+      subtitle: 'Vortex extraction, cellular algae mask & antioxidant infusion',
       icon: Hand,
-      price: '₹4,000'
+      price: 'From ₹3,500'
     },
     {
       id: 'bombini-ice-cream',
       title: 'Ice Cream Mani & Pedi',
-      subtitle: 'Bombini aroma fizz bath, whipped berry scrub & soothing reflexology',
+      subtitle: 'Bombini aroma fizz bath, whipped berry scrub & reflexology',
       icon: Droplet,
       price: '₹1,500'
-    },
-    {
-      id: 'rica-waxing',
-      title: 'Rica Italian Waxing',
-      subtitle: 'Colophony-free liposoluble painless waxing & soothing aftercare',
-      icon: Wind,
-      price: 'From ₹550'
     }
   ];
 
