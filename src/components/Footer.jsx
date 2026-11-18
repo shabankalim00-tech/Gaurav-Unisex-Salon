@@ -85,7 +85,7 @@ export default function Footer() {
                 <Clock className="w-4 h-4 text-[#B89248] shrink-0 mt-0.5" />
                 <div>
                   <p className="text-white font-medium">Monday – Sunday</p>
-                  <p className="text-[11px] text-[#888890]">10:00 AM – 09:00 PM</p>
+                  <p className="text-[11px] text-[#888890]">10:00 AM – 08:00 PM</p>
                 </div>
               </div>
               <p className="pt-2 text-[11px] text-[#888890] leading-relaxed">

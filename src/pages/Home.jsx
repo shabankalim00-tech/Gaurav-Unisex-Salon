@@ -415,7 +415,7 @@ export default function Home() {
             <div className="space-y-3 pt-2 text-xs text-white/90">
               <div className="flex items-center gap-3">
                 <Clock className="w-4 h-4 text-white shrink-0" />
-                <span>Open Everyday: 10:00 AM – 09:00 PM</span>
+                <span>Open Everyday: 10:00 AM – 08:00 PM</span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-white shrink-0" />

@@ -52,12 +52,12 @@ export default function Navbar() {
             <div className="flex items-center gap-4 flex-wrap justify-center text-[10.5px]">
               <span className="flex items-center gap-1.5 text-zinc-300">
                 <MapPin className="w-3 h-3 text-[#F1CD63]" />
-                <span>Central Avenue, New Delhi</span>
+                <span>Sector 6 Dwarka, New Delhi</span>
               </span>
               <span className="hidden sm:inline text-zinc-600">•</span>
               <span className="flex items-center gap-1.5 text-zinc-300">
                 <Clock className="w-3 h-3 text-[#F1CD63]" />
-                <span>Daily: 10:00 AM – 9:00 PM</span>
+                <span>Daily: 10:00 AM – 8:00 PM</span>
               </span>
             </div>
 
