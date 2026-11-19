@@ -47,17 +47,17 @@ export default function About() {
       <section className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-14 items-center">
           
-          {/* Left: Founder Portrait (Salon Owner Gaurav Verma) */}
+          {/* Left: Founder Portrait (Salon Owner Gaurav Salodiya) */}
           <div className="flex justify-center">
             <div className="relative w-full max-w-md aspect-[3/4] overflow-hidden shadow-xl border border-[#E2DFD8] group">
               <img 
                 src="/gaurav-owner.jpg" 
-                alt="Gaurav Verma - Founder & Creative Director" 
+                alt="Gaurav Salodiya - Founder & Creative Director" 
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-5 text-white text-left">
                 <span className="text-[10px] tracking-[0.25em] uppercase font-semibold text-[#F1CD63] block">Founder &amp; Master Artist</span>
-                <h4 className="font-serif text-lg tracking-wide text-white font-medium">Gaurav Verma</h4>
+                <h4 className="font-serif text-lg tracking-wide text-white font-medium">Gaurav Salodiya</h4>
               </div>
             </div>
           </div>

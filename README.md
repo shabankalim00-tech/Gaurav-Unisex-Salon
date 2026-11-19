@@ -12,7 +12,7 @@ A luxury, editorial web experience crafted for **Gaurav Unisex Salon**, featurin
 
 2. **Full Multi-Page Architecture**:
    - **Home (`/`)**: High-impact editorial hero, trust metrics, brand partner banner (Kérastase, L'Oréal, Olaplex, Dyson), featured services, live before/after slider, and Google review cards.
-   - **About Us (`/about`)**: Founder Gaurav Verma's story, 4 core hygiene & quality pillars, master stylist profiles, and salon interior atmosphere.
+   - **About Us (`/about`)**: Founder Gaurav Salodiya's story, 4 core hygiene & quality pillars, master stylist profiles, and salon interior atmosphere.
    - **Services & Pricing (`/services`)**: Filterable categorized menu (Balayage, Cuts, Botox, Hydrafacials, Men's Grooming, Bridal & Nails) with live search and direct booking buttons.
    - **Transformations & Lookbook (`/gallery`)**: Interactive before-and-after drag sliders, stylist credits, and an Instagram reel feed.
    - **Online Booking (`/booking`)**: Multi-step reservation wizard with stylist preferences, date/time pickers, guest notes, and dual-action dispatch (Instant WhatsApp + Online Confirmation).

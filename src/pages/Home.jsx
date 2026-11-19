@@ -34,9 +34,8 @@ export default function Home() {
   const weekDays = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
   const timeSlots = ['10:30 AM', '12:00 PM', '02:30 PM', '04:30 PM', '06:30 PM'];
 
-  // 6 Iconic Services: Top 3 for Women, Bottom 3 for Men (matching official rate cards)
+  // 6 Iconic Luxury Services for Women (matching official Ladies Rate Cards with high prices)
   const editorialServices = [
-    // --- TOP 3: WOMEN (Exact names & rates from Ladies Rate Cards) ---
     {
       id: 'gaurav-haircut',
       gender: 'women',
@@ -44,7 +43,7 @@ export default function Home() {
       title: "GAURAV'S HAIRCUT",
       subtitle: 'Architectural face-framing cut, wash & signature blow dry finish',
       icon: Scissors,
-      price: '₹600'
+      price: '₹800'
     },
     {
       id: 'highlights-full-global',
@@ -64,33 +63,32 @@ export default function Home() {
       icon: ShieldCheck,
       price: '₹10,000'
     },
-    // --- BOTTOM 3: MEN (Exact names & rates from Men's Rate Cards) ---
     {
-      id: 'mens-adv-haircut',
-      gender: 'men',
-      tag: "Men",
-      title: 'ADV. HAIR CUT',
-      subtitle: 'Precision scissor fade, razor beard sculpting & hot towel finish',
-      icon: Scissors,
-      price: '₹500'
-    },
-    {
-      id: 'mens-beard-maintain',
-      gender: 'men',
-      tag: "Men",
-      title: 'BEARD MAINTAIN',
-      subtitle: 'Beard sculpting, razor cheek line-up, trim & hydration',
+      id: 'b15-treatment',
+      gender: 'women',
+      tag: "Women",
+      title: 'B15 TREATMENT',
+      subtitle: 'Ultimate cellular fiber restructuring, intense keratin sealing & mirror gloss',
       icon: Sparkles,
-      price: '₹150'
+      price: '₹15,000'
     },
     {
-      id: 'mens-body-massage-60',
-      gender: 'men',
-      tag: "Men",
-      title: 'FULL BODY MASSAGE (60 MIN)',
-      subtitle: 'Holistic deep-tissue destress therapy with warm olive & almond oils',
+      id: 'adv-technique-color',
+      gender: 'women',
+      tag: "Women",
+      title: 'ADV. TECHNIQUE COLOR',
+      subtitle: 'French bespoke freehand balayage, multi-tone color melt & gloss toner',
       icon: Wind,
-      price: '₹2,000'
+      price: '₹6,500'
+    },
+    {
+      id: 'casmara-facial',
+      gender: 'women',
+      tag: "Women",
+      title: 'CASMARA FACIAL',
+      subtitle: 'Cellular algae peel-off mask, anti-aging firming & antioxidant gold infusion',
+      icon: Hand,
+      price: '₹5,000'
     }
   ];
 
@@ -155,10 +153,10 @@ export default function Home() {
       ======================================================== */}
       <section className="relative w-full h-[85vh] min-h-[600px] sm:min-h-[720px] flex items-center justify-center overflow-hidden">
         
-        {/* Full-bleed Edge-to-Edge Background Image (Male Stylist / Unisex Salon Artistry) */}
+        {/* Full-bleed Edge-to-Edge Background Image (Haute Coiffure & Luxury Hair Artistry) */}
         <img 
-          src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=2000&q=85" 
-          alt="Master Stylist Precision Hair Artistry at Gaurav Unisex Salon" 
+          src="https://images.unsplash.com/photo-1562322140-8baeececf3df?auto=format&fit=crop&w=2000&q=85" 
+          alt="Haute Coiffure & Luxury Hair Architecture at Gaurav Unisex Salon" 
           className="absolute inset-0 w-full h-full object-cover object-center"
         />
 
@@ -174,12 +172,9 @@ export default function Home() {
           </span>
 
           {/* Luxury Editorial Statement Headline */}
-          <h1 className="font-serif font-light text-4xl sm:text-6xl md:text-7xl lg:text-8xl text-white tracking-[0.16em] uppercase drop-shadow-xl leading-tight">
-            THE ART OF HAIR
+          <h1 className="font-serif font-light text-3xl sm:text-5xl md:text-6xl lg:text-7xl text-white tracking-[0.14em] uppercase drop-shadow-xl leading-tight max-w-5xl mx-auto">
+            THE ART OF HAIR ARCHITECTURE
           </h1>
-          <span className="font-serif font-light text-2xl sm:text-4xl md:text-5xl lg:text-6xl text-white/95 tracking-[0.18em] uppercase drop-shadow-lg mt-1 sm:mt-2">
-            &amp; ARCHITECTURE
-          </span>
 
           {/* Subtitle in Italic Serif */}
           <p className="font-serif italic font-normal text-white/90 text-lg sm:text-2xl md:text-3xl tracking-wider mt-4 sm:mt-5 drop-shadow-md">
@@ -213,12 +208,12 @@ export default function Home() {
             <div className="relative w-full max-w-sm aspect-[3/4] overflow-hidden shadow-xl border border-[#E2DFD8] group">
               <img 
                 src="/gaurav-owner.jpg" 
-                alt="Gaurav Verma - Founder & Creative Director" 
+                alt="Gaurav Salodiya - Founder & Creative Director" 
                 className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-700"
               />
               <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent p-5 text-white text-left">
                 <span className="text-[10px] tracking-[0.25em] uppercase font-semibold text-[#F1CD63] block">Founder &amp; Creative Director</span>
-                <h4 className="font-serif text-lg tracking-wide text-white font-medium">Gaurav Verma</h4>
+                <h4 className="font-serif text-lg tracking-wide text-white font-medium">Gaurav Salodiya</h4>
               </div>
             </div>
           </div>
